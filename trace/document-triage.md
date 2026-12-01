@@ -13,19 +13,19 @@ to check your work.
 | Feature | features/document-triage.feature, "Confidence determines who routes a claim form" (0.96, 0.90 and 0.72) |
 | Code | src/document-triage.js, triageDocument: confidence < threshold sends the document to human-review |
 | Evidence | npm run test:bdd -- --tags @003-US1-AS1: 3 scenarios (3 passed) |
-| Not proven by the evidence | That a document sent to human review carries a reason, and that Operations can change a type's threshold (003-FR-005) |
+| Not proven by the evidence | That a document sent to human review carries a reason, and that Operations can change a type's threshold (003-FR-014) |
 
 ## Trace 2
 
 | Link | What you found |
 | --- | --- |
 | Intent | |
-| Requirement | |
-| Scenario | |
-| Feature | |
-| Code | |
-| Evidence | |
-| Not proven by the evidence | |
+| Requirement | 003-FR-014: System MUST start a deadline clock at receipt, including nights, weekends and holidays, for every confirmed or suggested prior-authorization request, appeal or grievance.|
+| Scenario | 003-FR-014-review : GIVEN a suggested appeal received outside business hours |
+| Feature |  features/document-triage.feature "An expedited weekend appeal keeps its original clock"|
+| Code |src/document-triage.js, confidence < threshold sends the document to human-review |
+| Evidence | npm run test:bdd -- --tags @003-FR-014 1 scenario (1 passed) 3 steps (3 passed) |
+| Not proven by the evidence | That a document sent to human review carries a reason, and that Operations can change a type's threshold (003-FR-005) |
 
 ## Gaps
 
