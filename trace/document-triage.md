@@ -21,7 +21,7 @@ to check your work.
 | --- | --- |
 | Intent | |
 | Requirement | 003-FR-014: System MUST start a deadline clock at receipt, including nights, weekends and holidays, for every confirmed or suggested prior-authorization request, appeal or grievance.|
-| Scenario | 003-FR-014-review : GIVEN a suggested appeal received outside business hours |
+| Scenario | @003-US4-AS3 : An expedited weekend appeal keeps its original clock |
 | Feature |  features/document-triage.feature "An expedited weekend appeal keeps its original clock"|
 | Code |src/document-triage.js, confidence < threshold sends the document to human-review |
 | Evidence | npm run test:bdd -- --tags @003-FR-014 1 scenario (1 passed) 3 steps (3 passed) |
