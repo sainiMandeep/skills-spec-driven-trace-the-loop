@@ -13,7 +13,7 @@ to check your work.
 | Feature | features/document-triage.feature, "Confidence determines who routes a claim form" (0.96, 0.90 and 0.72) |
 | Code | src/document-triage.js, triageDocument: confidence < threshold sends the document to human-review |
 | Evidence | npm run test:bdd -- --tags @003-US1-AS1: 3 scenarios (3 passed) |
-| Not proven by the evidence | That a document sent to human review carries a reason, and that Operations can change a type's threshold (003-FR-014) |
+| Not proven by the evidence | That a document sent to human review carries a reason, and that Operations can change a type's threshold (003-FR-005) |
 
 ## Trace 2
 
@@ -25,7 +25,7 @@ to check your work.
 | Feature |  features/document-triage.feature "An expedited weekend appeal keeps its original clock"|
 | Code |src/document-triage.js, confidence < threshold sends the document to human-review |
 | Evidence | npm run test:bdd -- --tags @003-FR-014 1 scenario (1 passed) 3 steps (3 passed) |
-| Not proven by the evidence | That a document sent to human review carries a reason, and that Operations can change a type's threshold (003-FR-005) |
+| Not proven by the evidence | Trace 2 Triage, the on-call queue is notified. |
 
 ## Gaps
 
